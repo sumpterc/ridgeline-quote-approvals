@@ -1,0 +1,22 @@
+# secrets and local config
+.env
+.env.*
+!.env.example
+
+# Go build output
+/bin/
+*.test
+*.out
+
+# local runtime state
+/store/
+*.tmp
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+
+# challenge data pack (not redistributed)
+/data/
