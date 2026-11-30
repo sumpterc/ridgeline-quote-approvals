@@ -38,3 +38,13 @@
 - user_prompt: "Commit and push this to our repo."
 - assistant_response_summary: "Ran go vet and go test (all pass), scanned for secrets (none; .env, data/, store/ git-ignored). Since on main, created branch build-quote-approval-service and committed the whole uncommitted project (first agent's steps 1-5: rules, reporting, stock, model, engine, store, service, config, CLAUDE.md, .chat-history/log.md; this session's step 6: api, output, cmd/ridgeline, outputs/routing_results.json, .env.example, README, docs/diagrams.md, .chat-history/log-agent2.md) and pushed to origin."
 - files_affected: "none"
+---
+- timestamp: "2026-11-30T20:47:44Z"
+- user_prompt: "zip our entire dir and name it \"fullstack-fde-challenge.zip\" include untracked folders"
+- assistant_response_summary: "Confirmed no .env file exists. Zipped the whole ridgeline-quote-approvals folder (including git-ignored data/ and store/, and .git) to /Users/cartersj/fullstack-fde-challenge.zip in the parent directory, excluding only .DS_Store files; verified contents include README.md, .chat-history/, outputs/routing_results.json, .env.example."
+- files_affected: "/Users/cartersj/fullstack-fde-challenge.zip"
+---
+- timestamp: "2026-11-30T20:49:23Z"
+- user_prompt: "move to repo root"
+- assistant_response_summary: "Moved fullstack-fde-challenge.zip from /Users/cartersj/ into the repo root (/Users/cartersj/ridgeline-quote-approvals/). It is untracked and not git-ignored; not committed."
+- files_affected: "fullstack-fde-challenge.zip"
