@@ -1,0 +1,22 @@
+{
+  "version": "2026-10-12.1",
+  "timezone": "America/Chicago",
+  "specialist_role": "quote_specialist",
+  "low_confidence_threshold": 0.85,
+  "stock_max_age_hours": 24,
+  "reporting_max_age_hours": 36,
+  "duplicate_window_hours": 24,
+  "tiers": {
+    "specialist_only": {
+      "max_discount_pct": 15,
+      "net_total_below": 25000
+    },
+    "regional_manager": {
+      "max_discount_pct": 25,
+      "approver_role": "regional_manager"
+    },
+    "executive": {
+      "approver_role": "vp_sales"
+    }
+  }
+}
